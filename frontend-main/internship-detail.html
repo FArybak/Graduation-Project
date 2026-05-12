@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Details | TADREEBCOM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/detail.css" />
+</head>
+<body>
+<header class="navbar">
+  <a class="brand" href="index.html"><span class="logo">▥</span><span>TADREEBCOM</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="internships.html">Find Internships</a>
+    <a href="companies.html">Companies</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><span id="themeIcon">☾</span></button>
+    <a class="link-btn" href="login.html">Log in</a>
+    <a class="primary small" href="signup.html">Sign up</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<main class="detail-page">
+  <section class="container">
+    <a class="back-link" href="internships.html">← Back to internships</a>
+
+    <div id="detailLoading" class="side-card">Loading internship details...</div>
+
+    <div class="detail-grid hidden" id="internshipDetailGrid">
+      <div>
+        <article class="role-detail-card">
+          <div class="role-head">
+            <div class="big-avatar" id="detailInitials">?</div>
+            <div>
+              <span class="tag work" id="detailWorkType">Internship</span>
+              <h1 id="detailTitle">Internship title</h1>
+              <span class="company blue-link" id="detailCompany">Company</span>
+            </div>
+          </div>
+
+          <div class="tags detail-tags">
+            <span class="tag" id="detailLocation">⌾ Jordan</span>
+            <span class="tag" id="detailDuration">◷ Not specified</span>
+            <span class="tag duration" id="detailMajor">Major</span>
+            <span class="tag" id="detailApplicants">0 applicants</span>
+          </div>
+
+          <h2>About this role</h2>
+          <p id="detailDescription">No description available.</p>
+        </article>
+
+        <article class="apply-box apply-interaction" id="detailApplyBox">
+          <form class="apply-form" id="detailApplyForm">
+            <h2>Apply to this internship</h2>
+            <label>
+              Cover letter (optional)
+              <textarea id="coverLetter" placeholder="Why are you a great fit?"></textarea>
+            </label>
+            <button class="primary full" type="submit">Submit application</button>
+          </form>
+        </article>
+      </div>
+
+      <aside>
+        <article class="side-card">
+          <h2 id="aboutCompanyTitle">About company</h2>
+          <p>No reviews yet</p>
+          <p id="aboutCompanyText">Company details will appear here.</p>
+          <p><b>City:</b> <span id="companyCity">Jordan</span></p>
+        </article>
+
+        <button class="save-internship-btn" id="detailSaveBtn" type="button">
+          ♡ Save for later
+        </button>
+
+        <article class="side-card">
+          <h2>Recent reviews</h2>
+          <p>No reviews yet.</p>
+        </article>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div><a class="brand" href="index.html"><span class="logo">▥</span><span>TADREEBCOM</span></a><p>The trusted internship platform for Jordan.</p></div>
+    <span>© 2026 TADREEBCOM. All rights reserved.</span>
+  </div>
+</footer>
+  <script src="js/common.js"></script>
+  <script src="js/student.js"></script>
+  <script src="js/internship-detail.js"></script>
+</body>
+</html>
